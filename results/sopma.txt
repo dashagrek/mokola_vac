@@ -1,0 +1,24 @@
+SOPMA
+Сервер: https://npsa.lyon.inserm.fr/cgi-bin/npsa_automat.pl?page=/NPSA/npsa_sopma.html
+Задание: 959a95fd37fe, 2026-12-22
+Вход: results/construct.fasta, 357 остатков
+Параметры: 4 состояния, окно 17, порог сходства 8
+Исходный сервер npsa-prabi.ibcp.fr в момент расчёта был на обслуживании. Расчёт выполнен на форке NPS@ в Лионе, тот же метод SOPMA.
+
+Как в Table 5 статьи:
+Alpha helix (Hh)     42   11.76%
+3 10 helix (Gg)       0    0.00%
+Pi helix (Ii)         0    0.00%
+Beta bridge (Bb)      0    0.00%
+Extended strand (Ee) 57   15.97%
+Beta turn (Tt)       17    4.76%
+Bend region (Ss)      0    0.00%
+Random coil (Cc)    241   67.51%
+
+Сводка из текстового файла сервера, 4 состояния:
+Alpha helix  42   11.76%
+Beta sheet   59   16.53%
+Turn         20    5.60%
+Coil        236   66.11%
+
+Текстовый файл сервера: results/raw/sopma_construct.txt

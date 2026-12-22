@@ -1,0 +1,9 @@
+Protein-Sol
+URL: https://protein-sol.manchester.ac.uk/results/solubility/run-cf8cb6fc06c017daf629/results.html
+Sequence: results/construct.fasta
+Predicted scaled solubility: 0.650
+Population average: 0.45
+pI reported by Protein-Sol: 10.510
+Warning: POSSIBLE TM REGION PREDICTED. Kyte-Doolittle hydropathy 2.98, threshold 1.6.
+Protein-Sol states that the solubility prediction is invalid for membrane proteins.
+The construct contains the MITD transmembrane segment, so the scaled solubility should not be read as a firm solubility call for the full chain.

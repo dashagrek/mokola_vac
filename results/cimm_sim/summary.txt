@@ -1,0 +1,27 @@
+C-ImmSim job e3c6b354
+server https://cimmsim.iac.rm.cnr.it/
+date 2026-12-22 15:50, elapsed 0m 48s, status completed
+account temporary guest; full Output Page and PDF are not available
+input results/construct.fasta, 357 residues
+parameters: seed 12345, volume 20, steps 200
+HLA A0201, A0201, B0702, B0702, DRB1_0101, DRB1_0101
+injection: time step 1, vaccine (no LPS), adjuvant 100, antigen count 1000
+time axis: 200 steps, last day 66.3333, step 8 hours
+
+series	peak_day	peak	end
+Ag	1.3333	664650	0
+IgM	12.0000	616.2	61.3
+IgG1	14.6667	160.75	36.1
+IgG2	21.0000	40.9	8.1
+B cells	9.0000	474.95	445.25
+Th cells	12.3333	3834.85	1369.7
+Th0	0.6667	1351.75	180.7
+Th1	13.3333	2996.7	1176.55
+Th2	10.3333	34.25	12.45
+Th17	0.0000	0	0
+Tc cells	11.6667	9012.2	1374.05
+IFN-g	13.6667	41014.15	0
+IL-4	5.0000	26.3	0
+IL-12	6.0000	2062.25	0
+TGF-b	6.0000	9537.3	0
+IL-2	6.3333	24878.55	0

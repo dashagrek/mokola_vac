@@ -1,0 +1,28 @@
+SAVES v6.1 PROCHECK
+Both checks are for the full 357-residue ESMFold2-Fast model.
+
+Unrefined model
+Job: 680075
+Input: structures/esmfold2_fast.pdb
+Ramachandran plot: 79.7% core, 17.8% allow, 1.4% gener, 1.0% disall
+All Ramachandrans: 28 labelled residues (out of 355)
+Chi1-chi2 plots: 2 labelled residues (out of 173)
+Side-chain params: 5 better, 0 inside, 0 worse
+Residue properties: Max.deviation 19.9, Bad contacts 10
+Bond len/angle: 7.9, Morris et al class 1 2 2
+G-factors: Dihedrals -0.28, Covalent 0.17, Overall -0.09
+Planar groups: 96.7% within limits, 3.3% highlighted
+Results: https://saves.mbi.ucla.edu/results?job=680075&p=procheck
+
+Refined model, GalaxyRefine model 3
+Job: 680098
+Input: structures/esmfold2_refined.pdb
+Ramachandran plot: 96.9% core, 3.1% allow, 0.0% gener, 0.0% disall
+All Ramachandrans: 2 labelled residues (out of 355)
+Chi1-chi2 plots: 1 labelled residues (out of 167)
+Side-chain params: 5 better, 0 inside, 0 worse
+Residue properties: Max.deviation 3.9, Bad contacts 1
+Bond len/angle: 5.7, Morris et al class 1 1 2
+G-factors: Dihedrals 0.42, Covalent -0.09, Overall 0.22
+Planar groups: 100.0% within limits, 0.0% highlighted
+Results: https://saves.mbi.ucla.edu/results?job=680098&p=procheck

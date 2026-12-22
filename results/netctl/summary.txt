@@ -1,0 +1,39 @@
+NetCTL 1.2
+Сервер: https://services.healthtech.dtu.dk/services/NetCTL-1.2/
+Вход: data/mokola_proteins.fasta, пять белков, 3604 остатка
+Супертипы: A1 A2 A3 A24 A26 B7 B8 B27 B39 B44 B58 B62
+Вес C-концевого разреза 0.15, вес TAP 0.05, порог 0.75
+NetCTL оценивает только 9-меры.
+
+Эпитопы с меткой <-E, по белкам:
+supertype	N	P	M	G	L	total
+A1	17	7	4	16	71	115
+A2	12	8	3	15	87	125
+A3	15	8	4	27	89	143
+A24	12	3	6	16	71	108
+A26	18	7	1	18	58	102
+B7	12	5	5	14	61	97
+B8	15	5	7	13	73	113
+B27	9	6	6	16	56	93
+B39	12	3	4	19	86	124
+B44	14	4	6	12	41	77
+B58	12	6	7	19	79	123
+B62	23	10	8	27	116	184
+
+Выбранные CTL проекта:
+SRSSGIFLW	P 218	B58 COMB 0.9564, разрез 0.9760, выше порога
+YSFKILRHI	M 67	лучший A26 COMB 0.6186, разрез 0.6072, ни на одном супертипе не выше 0.75
+FRSIKMTYL	L 1532	B8 1.1958, B27 1.2501, B39 1.3083, разрез 0.7855
+RRLSHFRKL	G 318	B27 COMB 1.8980, разрез 0.8844
+SYLAAAMHLF	N 72-81	10-мер, NetCTL его не считает
+SYLAAAMHL	N 72	A24 COMB 1.5214, разрез 0.9652
+YLAAAMHLF	N 73	выше порога на A1 A2 A24 A26 B8 B39 B58 B62, лучший A26 1.7392
+
+CTL статьи, для сверки:
+WSTIPNFRF	A1 0.8132, B58 1.3338, B62 0.8014
+LIQEDINSY	A1 0.9839, A26 1.4224, B62 1.3778
+SFKILRHIL	B8 1.1872
+PSCETNHDY	A1 2.2503, B62 0.7831
+LSSCGNAGY	A1 2.7271, B58 0.7822, B62 1.2074
+
+Полные таблицы: results/netctl/predictions.tsv и results/netctl/selected_ctl.tsv

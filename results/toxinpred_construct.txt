@@ -1,0 +1,7 @@
+ToxinPred
+Job: 46382
+Input: results/construct.fasta, 357 residues
+Method: SVM Swiss-Prot
+Threshold: 0.0
+SVM score: -0.90
+Prediction: Non-Toxin

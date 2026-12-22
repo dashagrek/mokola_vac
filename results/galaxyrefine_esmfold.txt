@@ -1,0 +1,19 @@
+GalaxyRefine job 410546
+Title: mokola_esmfold_357
+Input: structures/esmfold2_fast.pdb
+Report: https://galaxy.seoklab.org/cgi-bin/report_REFINE.cgi?key=007c91fbe906e5d037f6eb03754f13cc
+Status: completed
+
+GalaxyRefine table:
+model    GDT-HA  RMSD   MolProbity  clash  poor rotamers  Rama favored
+Initial  1.0000  0.000  2.494       15.9   1.5            84.8
+MODEL 1  0.9300  0.521  1.313       5.8    0.4            99.2
+MODEL 2  0.9293  0.520  1.346       6.3    0.0            98.6
+MODEL 3  0.9286  0.508  1.250       4.8    0.4            99.4
+MODEL 4  0.9209  0.526  1.336       6.1    0.0            98.9
+MODEL 5  0.9160  0.539  1.289       5.4    0.0            98.6
+
+Selected model 3: lowest MolProbity score.
+Saved as structures/esmfold2_refined.pdb
+
+These MolProbity numbers are the ones printed by GalaxyRefine.

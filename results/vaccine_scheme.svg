@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="250" viewBox="0 0 980 250" role="img" aria-label="Схема мРНК-конструкции вакцины">
+  <rect width="980" height="250" fill="#ffffff"/>
+  <text x="490" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#222">мРНК-конструкция</text>
+
+  <circle cx="34" cy="78" r="24" fill="#9aa0a6"/>
+  <text x="34" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#fff">5′Cap</text>
+
+  <rect x="66" y="56" width="58" height="44" rx="4" fill="#2e7d32"/>
+  <text x="95" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#fff">5′UTR</text>
+
+  <rect x="130" y="56" width="62" height="44" rx="4" fill="#1565c0"/>
+  <text x="161" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#fff">Kozak</text>
+
+  <rect x="198" y="56" width="46" height="44" rx="4" fill="#6a1b9a"/>
+  <text x="221" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#fff">tPA</text>
+
+  <rect x="250" y="56" width="74" height="44" rx="4" fill="#ad1457"/>
+  <text x="287" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff">HBD-1</text>
+  <text x="287" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#fff">адъювант</text>
+
+  <text x="348" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#333">EAAAK</text>
+  <line x1="330" y1="78" x2="366" y2="78" stroke="#333" stroke-width="2"/>
+
+  <rect x="372" y="48" width="250" height="60" rx="4" fill="#fff8f0" stroke="#ef6c00"/>
+  <text x="497" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#333">GPGPG</text>
+  <rect x="380" y="58" width="42" height="40" rx="3" fill="#ef6c00"/><text x="401" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff">HTL</text>
+  <rect x="428" y="58" width="42" height="40" rx="3" fill="#ef6c00"/><text x="449" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff">HTL</text>
+  <rect x="476" y="58" width="42" height="40" rx="3" fill="#ef6c00"/><text x="497" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff">HTL</text>
+  <rect x="524" y="58" width="42" height="40" rx="3" fill="#ef6c00"/><text x="545" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff">HTL</text>
+  <rect x="572" y="58" width="42" height="40" rx="3" fill="#ef6c00"/><text x="593" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff">HTL</text>
+
+  <path d="M622 78 H660 V168 H34" fill="none" stroke="#333" stroke-width="2"/>
+
+  <text x="70" y="158" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#333">KK</text>
+  <rect x="50" y="168" width="250" height="60" rx="4" fill="#f5f5f5" stroke="#212121"/>
+  <text x="175" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#333">GPGPG</text>
+  <rect x="58" y="178" width="42" height="40" rx="3" fill="#212121"/><text x="79" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff">B</text>
+  <rect x="106" y="178" width="42" height="40" rx="3" fill="#212121"/><text x="127" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff">B</text>
+  <rect x="154" y="178" width="42" height="40" rx="3" fill="#212121"/><text x="175" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff">B</text>
+  <rect x="202" y="178" width="42" height="40" rx="3" fill="#212121"/><text x="223" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff">B</text>
+  <rect x="250" y="178" width="42" height="40" rx="3" fill="#212121"/><text x="271" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff">B</text>
+
+  <text x="324" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#333">KK</text>
+  <line x1="306" y1="198" x2="342" y2="198" stroke="#333" stroke-width="2"/>
+
+  <rect x="348" y="168" width="250" height="60" rx="4" fill="#f1f8f1" stroke="#2e7d32"/>
+  <text x="473" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#333">AAY</text>
+  <rect x="356" y="178" width="42" height="40" rx="3" fill="#2e7d32"/><text x="377" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff">CTL</text>
+  <rect x="404" y="178" width="42" height="40" rx="3" fill="#2e7d32"/><text x="425" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff">CTL</text>
+  <rect x="452" y="178" width="42" height="40" rx="3" fill="#2e7d32"/><text x="473" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff">CTL</text>
+  <rect x="500" y="178" width="42" height="40" rx="3" fill="#2e7d32"/><text x="521" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff">CTL</text>
+  <rect x="548" y="178" width="42" height="40" rx="3" fill="#2e7d32"/><text x="569" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff">CTL</text>
+
+  <rect x="610" y="176" width="54" height="44" rx="4" fill="#f9a825"/>
+  <text x="637" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#222">MITD</text>
+  <rect x="670" y="176" width="46" height="44" rx="4" fill="#6d4c41"/>
+  <text x="693" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#fff">стоп</text>
+  <rect x="722" y="176" width="58" height="44" rx="4" fill="#2e7d32"/>
+  <text x="751" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#fff">3′UTR</text>
+  <rect x="786" y="176" width="70" height="44" rx="4" fill="#c62828"/>
+  <text x="821" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#fff">Poly-A</text>
+</svg>
