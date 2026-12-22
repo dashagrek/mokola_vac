@@ -1,0 +1,28 @@
+NetChop 3.1 C-term 3.0, threshold 0.5
+Job: 6B2A76020014BD5393D88098
+Sequence: results/construct.fasta
+Cleavage sites: 105 of 357 residues
+
+Internal cuts inside selected epitopes, score >= 0.5. C-terminus is listed separately.
+CTL 242-250 SRSSGIFLW  internal 0 [-]; C-term W250 0.957 cleaved
+CTL 254-262 YSFKILRHI  internal 2 [Y254:0.968, F256:0.935]; C-term I262 0.617 cleaved
+CTL 266-274 FRSIKMTYL  internal 2 [F266:0.525, Y273:0.959]; C-term L274 0.935 cleaved
+CTL 278-286 RRLSHFRKL  internal 4 [R278:0.607, L280:0.808, F283:0.571, K285:0.915]; C-term L286 0.940 cleaved
+CTL 290-299 SYLAAAMHLF  internal 4 [Y291:0.961, L292:0.757, A293:0.628, L298:0.958]; C-term F299 0.391 NOT cleaved
+HTL 64-78 GNRRMIGLVKVVIGL  internal 3 [V74:0.976, V75:0.796, I76:0.936]; C-term L78 0.968 cleaved
+HTL 84-98 VSRESNLAKTLIGNI  internal 5 [V84:0.830, R86:0.869, L90:0.697, K92:0.653, L94:0.951]; C-term I98 0.418 NOT cleaved
+HTL 104-118 KKVHIRRYIAVSSNH  internal 5 [V106:0.747, Y111:0.734, I112:0.712, V114:0.961, N117:0.569]; C-term H118 0.431 NOT cleaved
+HTL 124-138 MTSSFSSEIYLRFSK  internal 7 [M124:0.813, S127:0.553, I132:0.938, Y133:0.948, L134:0.978, R135:0.871, F136:0.974]; C-term K138 0.677 cleaved
+HTL 144-158 RNPLTWKYFHSIQSK  internal 4 [L147:0.919, W149:0.937, Y151:0.976, I155:0.967]; C-term K158 0.954 cleaved
+B 161-168 VDRVENSE  internal 3 [V161:0.722, R163:0.502, V164:0.959]; C-term E168 0.081 NOT cleaved
+B 174-185 QTQQSPDDENTS  internal 3 [T175:0.860, Q176:0.780, Q177:0.920]; C-term S185 0.341 NOT cleaved
+B 191-198 SSNGKKAM  internal 3 [G194:0.882, K195:0.931, K196:0.965]; C-term M198 0.701 cleaved
+B 204-218 MNVPGVERIAEKGGK  internal 7 [M204:0.679, V206:0.583, V209:0.769, R211:0.819, I212:0.941, A213:0.659, K215:0.956]; C-term K218 0.411 NOT cleaved
+B 224-239 EARVEASLADDGTVDS  internal 4 [V227:0.976, A229:0.959, L231:0.949, V237:0.692]; C-term S239 0.754 cleaved
+
+AAY tyrosines:
+Y253 0.512 cleaved
+Y265 0.941 cleaved
+Y277 0.726 cleaved
+Y289 0.920 cleaved
+Y302 0.464 NOT cleaved

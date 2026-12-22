@@ -1,0 +1,12 @@
+Codon optimization
+Host: Homo sapiens
+Table: Kazusa, species 9606, frequencies per thousand
+Method: most frequent codon, then synonymous swaps that lower GC toward 60%
+Swap kept only if codon frequency is at least 0.6 of the best codon for that amino acid
+Stop codon: TAA
+Input: results/construct.fasta
+Protein length: 357
+CDS length including stop: 1074
+CAI: 0.972
+GC: 59.96%
+Translation matches results/construct.fasta
